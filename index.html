@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Association Défense, Justice et Droit pour Tous</title>
+  <meta name="description" content="Association engagée à défendre les droits de chaque individu, conseils juridiques adaptés, abonnement mensuel 10 €.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700;900&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%;font-family:'Roboto',sans-serif;scroll-behavior:smooth;background:#f5f7fa;color:#2d3748}
+    a{text-decoration:none;color:inherit}
+    .container{max-width:1200px;margin:auto;padding:0 1rem}
+    header{position:fixed;top:0;width:100%;background:rgba(255,255,255,0.85);backdrop-filter:blur(10px);z-index:50;box-shadow:0 2px 10px rgba(0,0,0,0.1);}
+    header .container{display:flex;justify-content:space-between;align-items:center;padding:1rem 0}
+    header h1{font-family:'Raleway',sans-serif;font-weight:900;font-size:1.7rem;color:#1a202c}
+    nav a{margin-left:1.5rem;font-weight:700;color:#2b6cb0;transition:color .3s}
+    nav a:hover{color:#2c5282}
+    .hero{padding:8rem 0 6rem;background:linear-gradient(120deg,#3182ce,#63b3ed);color:white;text-align:center;position:relative;overflow:hidden}
+    .hero::after{content:"";position:absolute;top:-50px;left:-50px;width:200%;height:200%;background:radial-gradient(circle at center,rgba(255,255,255,0.15) 0%,transparent 70%);animation:pulse 10s infinite alternate}
+    @keyframes pulse{0%{transform:scale(1)}100%{transform:scale(1.2)}}
+    .hero h2{font-family:'Raleway',sans-serif;font-size:3rem;font-weight:900;line-height:1.2;margin-bottom:1rem}
+    .hero p{max-width:700px;margin:0 auto 2rem;font-size:1.2rem;}
+    .hero .btn-primary{background:white;color:#2b6cb0;padding:0.9rem 2rem;border-radius:9999px;font-weight:700;transition:transform .2s, background .3s}
+    .hero .btn-primary:hover{transform:translateY(-3px);background:#ebf8ff}
+    section{padding:5rem 0}
+    .section-title{font-family:'Raleway',sans-serif;font-weight:900;font-size:2.2rem;text-align:center;margin-bottom:2rem;color:#1a202c}
+    .section-sub{max-width:800px;margin:0 auto 2rem;text-align:center;color:#4a5568;font-size:1.1rem}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;margin-top:2rem}
+    .card{background:white;border-radius:1rem;padding:2rem;box-shadow:0 8px 20px rgba(0,0,0,0.08);transition:transform .3s, box-shadow .3s}
+    .card:hover{transform:translateY(-5px);box-shadow:0 12px 25px rgba(0,0,0,0.12)}
+    .card h3{font-weight:700;color:#2b6cb0;margin-bottom:0.75rem;font-size:1.3rem}
+    .card p{color:#4a5568;line-height:1.6}
+    .subscribe{background:linear-gradient(120deg,#63b3ed,#3182ce);color:white}
+    .subscribe .inner{max-width:700px;margin:auto;background:white;color:#2d3748;padding:2.5rem;border-radius:1rem;box-shadow:0 8px 30px rgba(0,0,0,0.2)}
+    form label{font-size:0.9rem;font-weight:700;margin-bottom:0.3rem;display:block;color:#2d3748}
+    form input{width:100%;padding:0.8rem;border:1px solid #cbd5e0;border-radius:0.5rem;margin-bottom:1rem;font-size:1rem}
+    .btn-submit{background:#2b6cb0;color:white;padding:0.8rem 1.5rem;border:none;border-radius:0.5rem;font-weight:700;cursor:pointer;transition:background .3s}
+    .btn-submit:hover{background:#2c5282}
+    footer{background:#1a202c;color:#e2e8f0;text-align:center;padding:2rem 1rem;margin-top:2rem}
+    @media(max-width:640px){.hero h2{font-size:2.2rem}header h1{font-size:1.3rem}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Association Défense, Justice et Droit pour Tous</h1>
+      <nav>
+        <a href="#about">À propos</a>
+        <a href="#services">Services</a>
+        <a href="#abonnement">Abonnement</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>Vos droits, notre mission</h2>
+      <p>Même quand tout semble compliqué : de la simple démarche administrative aux procédures judiciaires, notre collège d’experts est disponible 24h/24.</p>
+      <a href="#abonnement" class="btn-primary">S'abonner — 10 €/mois</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <h3 class="section-title">À propos de notre association</h3>
+      <p class="section-sub">Bienvenue chez Association Défense, Justice et Droit pour Tous. Nous sommes une association engagée à défendre les droits de chaque individu, en offrant des conseils juridiques adaptés à vos besoins. Notre mission est de garantir une justice équitable pour tous.</p>
+      <p class="section-sub">Chaque procédure ne nécessite pas l'assistance d'un avocat : nous sommes là pour vous guider, vous conseiller et vous accompagner tout au long de vos démarches. Nous proposons un abonnement mensuel simple et économique à seulement 10 € pour anticiper vos problèmes ou démarches juridiques et obtenir des résultats rapides, clairs et efficaces.</p>
+    </div>
+  </section>
+
+  <section id="services" style="background:#edf2f7;">
+    <div class="container">
+      <h3 class="section-title">Nos prestations principales</h3>
+      <div class="grid">
+        <div class="card"><h3>Conseils personnalisés</h3><p>Mise en demeure, jugement/ordonnance, acte de saisie, acte de signification, commandements…</p></div>
+        <div class="card"><h3>Aide à la création</h3><p>Assistance professionnelle pour la création d'entreprise, d'association, de société, rédaction de statuts ou dissolution.</p></div>
+        <div class="card"><h3>Documents juridiques</h3><p>Modèles de lettres et documents pour licenciement, retraite, contestation, demande de bourse, et plus encore.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="abonnement" class="subscribe">
+    <div class="container">
+      <div class="inner">
+        <h3 class="section-title" style="color:#2b6cb0">Formulaire d'abonnement</h3>
+        <p class="section-sub" style="color:#4a5568">Remplissez vos coordonnées pour recevoir votre confirmation et l'accès à votre espace client.</p>
+        <form onsubmit="handleSubmit(event)">
+          <label for="nom">Nom</label>
+          <input id="nom" type="text" required placeholder="Dupont">
+          <label for="prenom">Prénom</label>
+          <input id="prenom" type="text" required placeholder="Alice">
+          <label for="email">Adresse e-mail</label>
+          <input id="email" type="email" required placeholder="alice@example.com">
+          <label for="tel">Numéro de téléphone</label>
+          <input id="tel" type="tel" placeholder="06 12 34 56 78">
+          <label style="display:flex;align-items:center;gap:0.5rem;margin-top:0.5rem">
+            <input type="checkbox" required> J'accepte les <a href="#cgu-section">conditions générales</a>
+          </label>
+          <button type="submit" class="btn-submit" style="margin-top:1rem;width:100%">S'abonner — 10 €/mois</button>
+          <div id="form-message" role="status" style="margin-top:1rem;display:none;padding:0.75rem;border-radius:0.5rem;background:#bee3f8;color:#2b6cb0"></div>
+        </form>
+        <div id="cgu-section" class="section-sub" style="margin-top:1.5rem;font-size:0.9rem;color:#4a5568">
+          <strong>Conditions générales</strong> : Abonnement mensuel résiliable à tout moment. Le service inclut l'accès à des conseils et la création de documents standards. Les frais liés à une procédure judiciaire particulière ne sont pas couverts sauf accord préalable.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Association Défense, Justice et Droit pour Tous — Tous droits réservés.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function handleSubmit(e){
+      e.preventDefault();
+      const nom=document.getElementById('nom').value.trim();
+      const email=document.getElementById('email').value.trim();
+      const msg=document.getElementById('form-message');
+      if(!nom||!email){
+        msg.style.display='block';
+        msg.style.background='#fed7d7';
+        msg.style.color='#c53030';
+        msg.textContent='Merci de renseigner votre nom et votre email.';
+        return;
+      }
+      msg.style.display='block';
+      msg.style.background='#bee3f8';
+      msg.style.color='#2b6cb0';
+      msg.textContent='Merci ! Votre demande est bien reçue. Un email de confirmation vous sera envoyé.';
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
